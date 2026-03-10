@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Self-Fulfilling Prophecy | The Missing O Bulletin</title>
+
+    <link rel="icon" type="image/png" href="../favicon.png">
+
+    <style>
+        body { 
+            background-color: #ffe2ea; 
+            color: #1a2d44; 
+            font-family: "Times New Roman", Times, serif; 
+            margin: 0; 
+            padding: 0; 
+        }
+        * { box-sizing: border-box; }
+
+        /* Header Layout (Matches your Publications page) */
+        .site-header { 
+            background-color: #d3708b; 
+            padding: 15px 0;
+            border-bottom: 4px solid #1a2d44;
+        }
+        
+        .header-content {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center; 
+            padding: 0 40px;
+        }
+
+        .header-logo { height: 80px; width: auto; }
+        h1.site-title { font-size: 50px; margin: 0 0 0 25px; letter-spacing: 4px; }
+
+        /* Content Layout */
+        .page-container { max-width: 1440px; margin: 0 auto; padding: 40px; }
+        
+        .article-grid { display: flex; gap: 40px; }
+        .sidebar { width: 25%; text-align: center; }
+        .main-content { width: 75%; }
+
+        .article-thumb { width: 100%; max-width: 280px; border-radius: 4px; margin-bottom: 20px; }
+
+        /* Navigation Button */
+        .btn-nav { 
+            display: inline-block;
+            background-color: #1a2d44; 
+            color: #ffe2ea; 
+            padding: 12px 40px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-nav:hover { opacity: 0.8; transform: translateY(-2px); }
+
+        /* Text Styles */
+        h2 { font-size: 42px; color: #1a2d44; margin-bottom: 10px; }
+        .meta-info { font-size: 18px; margin-bottom: 30px; border-bottom: 1px solid #d3708b; padding-bottom: 10px; }
+        p { font-size: 20px; line-height: 1.6; text-align: justify; margin-bottom: 20px; }
+
+        @media (max-width: 768px) {
+            .article-grid { flex-direction: column; }
+            .sidebar, .main-content { width: 100%; }
+            h1.site-title { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <img src="../logo.png" alt="Logo" class="header-logo" />
+            <h1 class="site-title">PUBLICATION 1, SERIES 2024</h1>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <div class="article-grid">
+            <div class="sidebar">
+                <img src="publication1series2026.png" alt="Article Thumbnail" class="article-thumb">
+                <a href="../publications.html" class="btn-nav">HOME</a>
+            </div>
+
+            <div class="main-content">
+                <h2>TResearch Brief: The Evolution and Divergence of Modern Database Architectures</h2>
+                <div class="meta-info">
+                    <strong>By: Ashley K. | 2024, January 14</strong>
+                </div>
+
+                <h3>Abstract</h3>
+                <p>For decades, the Relational Database Management System (RDBMS) was the industry standard. However, the explosion of "Big Data" and the requirements of cloud-scale applications have led to a fragmented landscape. This paper examines the transition from monolithic SQL systems to specialized NoSQL and NewSQL frameworks, highlighting the trade-offs necessitated by distributed computing constraints.</p>
+                
+                <h3>1. The Relational Foundation and the SQL Dominance</h3>
+                <p>The relational model, proposed by E.F. Codd in 1970, utilizes structured tables and normalization to ensure data integrity. These systems are defined by ACID properties (Atomicity, Consistency, Isolation, Durability). While highly reliable, proprietary giants like Oracle and Microsoft SQL Server often struggle with horizontal scalability—the ability to add more servers to a cluster rather than just making one server more powerful.</p>
+
+                <h3>2. The NoSQL Revolution and the CAP Theorem</h3>
+                <p>As web-scale companies (Google, Amazon, Facebook) outgrew traditional RDBMS, NoSQL emerged. These systems prioritize "Availability" and "Partition Tolerance" over immediate "Consistency." This is governed by the CAP Theorem, which posits that a distributed system can only fully satisfy two of these three pillars simultaneously.</p>
+                <p>- Document Stores: (e.g., MongoDB) allow for polymorphic data schemas.</p>
+                <p>- Key-Value Stores: (e.g., Redis) offer sub-millisecond latency for simple lookups.</p>
+                
+                <h3>The Feedback Loop: A Self-Fulfilling Prophecy</h3>
+                <p>Management often points to tech degradation as proof that "human-led ICT is inefficient," leading them to double down on the very automation that caused the decay.</p>
+
+                <h3>3. The Emergence of NewSQL and Hybrid Systems</h3>
+                <p>The current frontier involves "NewSQL", proprietary and open-source systems that attempt to provide the horizontal scalability of NoSQL while maintaining the ACID guarantees of traditional SQL. Examples include Google Spanner and CockroachDB, which use atomic clocks and Paxos consensus algorithms to synchronize data across the globe.</p>
+
+                <h3>Conclusion</h3>
+                <p>The "single source" of database knowledge no longer exists because the industry has moved toward Polyglot Persistence. Modern enterprises rarely use one database; they use a "mesh" of proprietary and open-source engines, each chosen for a specific task (e.g., Neo4j for social graphs, Snowflake for data warehousing, and PostgreSQL for transactions).</p>
+
+                <p><strong>References</strong></p>
+
+                <p dir="ltr" role="presentation">Armbrust, M., Ghodsi, A., Xin, R. S., & Zaharia, M. (2020). Delta Lake: High-performance ACID table storage over cloud object stores. <em>Proceedings of the VLDB Endowment, 13</em>(12), 3411–3424. 
+                   <a href="https://doi.org/10.14778/3415477.3415556" style="text-decoration: underline;">https://doi.org/10.14778/3415477.3415556</a>
+                </p>
+ 
+                <p dir="ltr" role="presentation">Brewer, E. A. (2000, July). <em>Towards robust distributed systems </em> [Keynote address]. Proceedings of the 19th Annual ACM Symposium on Principles of Distributed Computing (PODC), Portland, OR, United States. 
+                    <a href="https://doi.org/10.1145/343477.343502" style="text-decoration: underline;">https://doi.org/10.1145/343477.343502</a>
+                </p>
+
+                <p dir="ltr" role="presentation">Codd, E. F. (1970). A relational model of data for large shared data banks. <em>Communications of the ACM, 13</em>(6), 377–387. 
+                    <a href="https://doi.org/10.1145/362384.362685" style="text-decoration: underline;">https://doi.org/10.1145/362384.362685</a>
+                </p>
+
+                <p dir="ltr" role="presentation">Corbett, J. C., Dean, J., Epstein, M., Fikes, A., Frost, C., Furman, J. J., Ghemawat, S., Gubarev, A., Heiser, C., Hochschild, P., Hsieh, W., Kanthak, S., Kogan, E., Li, H., Lloyd, A., Melnik, S., Mwaura, D., Nagle, D., Quinlan, S., ... Woodford, D. (2013). Spanner: Google’s globally distributed database. <em>ACM Transactions on Computer Systems, 31</em>(3), 1–22. 
+                    <a href="https://doi.org/10.1145/2491245" style="text-decoration: underline;">https://doi.org/10.1145/2491245</a>
+                </p>
+
+                <p dir="ltr" role="presentation">DeCandia, G., Hastorun, D., Jampani, M., Kakulapati, G., Lakshman, A., Pilchin, A., Sivasubramanian, S., Vosshall, P., & Vogels, W. (2007). <em>Dynamo: Amazon’s highly available key-value store. </em>ACM SIGOPS Operating Systems Review. 
+                    <a href="https://doi.org/10.1145/1323293.1294281" style="text-decoration: underline;">https://doi.org/10.1145/1323293.1294281</a>
+                </p>
+
+                <p dir="ltr" role="presentation">Kleppmann, M. (2017). <em>Designing data-intensive applications: The big ideas behind reliable, scalable, and maintainable systems. </em>O'Reilly Media.</p>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
