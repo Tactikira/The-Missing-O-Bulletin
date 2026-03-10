@@ -6,7 +6,7 @@
     <title>Publications | The Missing O Bulletin</title>
 
     <link rel="icon" type="image/png" href="favicon.png">
-    
+
     <style>
         /* General Styles */
         body { 
@@ -18,25 +18,41 @@
         }
         * { box-sizing: border-box; }
 
-        .row-container { 
-            max-width: 1440px; 
-            margin: 0 auto; 
-            display: flex;
-            padding: 20px;
-        }
-
-        /* Header Layout */
+        /* Fixed Header Styles */
         .site-header { 
             background-color: #d3708b; 
-            align-items: center; 
+            padding: 15px 0;
+            border-bottom: 4px solid #1a2d44;
         }
         
-        .logo-area { width: 10%; }
-        .title-area { width: 70%; padding-left: 20px; }
-        .nav-area { width: 20%; text-align: center; }
+        .header-content {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center; 
+            justify-content: space-between; 
+            padding: 0 40px;
+        }
 
-        h1 { color: #1a2d44; font-size: 63px; margin: 0; }
-        .year-label { color: #d3708b; font-size: 38px; margin: 20px 0; font-weight: bold; }
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 25px; 
+        }
+
+        .header-logo {
+            height: 80px; 
+            width: auto;
+            display: block;
+        }
+
+        h1 { 
+            color: #1a2d44; 
+            font-size: 50px; 
+            margin: 0; 
+            letter-spacing: 4px;
+            font-weight: 700;
+        }
 
         /* Buttons */
         .button {
@@ -45,15 +61,24 @@
             text-align: center;
             transition: 0.3s;
             cursor: pointer;
-            border-radius: 6px;
+            border-radius: 8px;
             font-weight: bold;
         }
+        
         .btn-home { 
             background-color: #f29eb7; 
             color: #1a2d44; 
-            font-size: 21px; 
+            font-size: 18px; 
             padding: 12px 35px; 
+            border: 2px solid transparent;
         }
+        
+        .btn-home:hover { 
+            background-color: #1a2d44; 
+            color: #f29eb7;
+            border-color: #f29eb7;
+        }
+
         .btn-visit { 
             background-color: #1a2d44; 
             color: #ffe2ea; 
@@ -61,9 +86,25 @@
             padding: 10px 40px;
             margin-top: 15px;
         }
+        
         .button:hover { opacity: 0.8; transform: translateY(-2px); }
 
-        /* Publication Layout */
+        /* Main Content Layout */
+        .row-container { 
+            max-width: 1440px; 
+            margin: 0 auto; 
+            display: flex;
+            padding: 20px 40px;
+        }
+
+        .year-label { 
+            color: #d3708b; 
+            font-size: 38px; 
+            margin: 20px 0; 
+            font-weight: bold; 
+        }
+
+        /* Publication Specifics */
         .pub-image-box { width: 25%; text-align: center; }
         .pub-text-box { width: 75%; padding-left: 30px; }
         
@@ -75,30 +116,44 @@
             border-radius: 4px;
         }
 
-        .line-divider { border-top: 1px solid #dddddd; width: 100%; margin: 10px 0; }
+        .line-divider { 
+            border-top: 1px solid #dddddd; 
+            width: 100%; 
+            margin: 10px 0; 
+            max-width: 1440px;
+            margin-left: auto;
+            margin-right: auto;
+        }
 
         /* Mobile Responsive */
         @media (max-width: 768px) {
-            .row-container { flex-direction: column; text-align: center; }
-            .logo-area, .title-area, .nav-area, .pub-image-box, .pub-text-box { 
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .header-left {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .row-container { flex-direction: column; text-align: center; padding: 20px; }
+            .pub-image-box, .pub-text-box { 
                 width: 100%; 
                 padding: 15px 0; 
             }
-            h1 { font-size: 42px; }
+            h1 { font-size: 32px; }
         }
     </style>
 </head>
 <body>
 
     <header class="site-header">
-        <div class="row-container">
-            <div class="logo-area">
-                <img alt="Logo" src="logo.png" style="width:100%; max-width:120px;" />
-            </div>
-            <div class="title-area">
+        <div class="header-content">
+            <div class="header-left">
+                <img src="logo.png" alt="Logo" class="header-logo" />
                 <h1>PUBLICATIONS</h1>
             </div>
-            <div class="nav-area">
+            <div class="header-right">
                 <a href="index.html" class="button btn-home">HOME</a>
             </div>
         </div>
