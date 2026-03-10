@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Self-Fulfilling Prophecy | The Missing O Bulletin</title>
+
+    <link rel="icon" type="image/png" href="../favicon.png">
+
+    <style>
+        body { 
+            background-color: #ffe2ea; 
+            color: #1a2d44; 
+            font-family: "Times New Roman", Times, serif; 
+            margin: 0; 
+            padding: 0; 
+        }
+        * { box-sizing: border-box; }
+
+        /* Header Layout (Matches your Publications page) */
+        .site-header { 
+            background-color: #d3708b; 
+            padding: 15px 0;
+            border-bottom: 4px solid #1a2d44;
+        }
+        
+        .header-content {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center; 
+            padding: 0 40px;
+        }
+
+        .header-logo { height: 80px; width: auto; }
+        h1.site-title { font-size: 50px; margin: 0 0 0 25px; letter-spacing: 4px; }
+
+        /* Content Layout */
+        .page-container { max-width: 1440px; margin: 0 auto; padding: 40px; }
+        
+        .article-grid { display: flex; gap: 40px; }
+        .sidebar { width: 25%; text-align: center; }
+        .main-content { width: 75%; }
+
+        .article-thumb { width: 100%; max-width: 280px; border-radius: 4px; margin-bottom: 20px; }
+
+        /* Navigation Button */
+        .btn-nav { 
+            display: inline-block;
+            background-color: #1a2d44; 
+            color: #ffe2ea; 
+            padding: 12px 40px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-nav:hover { opacity: 0.8; transform: translateY(-2px); }
+
+        /* Text Styles */
+        h2 { font-size: 42px; color: #1a2d44; margin-bottom: 10px; }
+        .meta-info { font-size: 18px; margin-bottom: 30px; border-bottom: 1px solid #d3708b; padding-bottom: 10px; }
+        p { font-size: 20px; line-height: 1.6; text-align: justify; margin-bottom: 20px; }
+
+        @media (max-width: 768px) {
+            .article-grid { flex-direction: column; }
+            .sidebar, .main-content { width: 100%; }
+            h1.site-title { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <img src="../logo.png" alt="Logo" class="header-logo" />
+            <h1 class="site-title">PUBLICATION 14, SERIES 2023</h1>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <div class="article-grid">
+            <div class="sidebar">
+                <img src="publication1series2026.png" alt="Article Thumbnail" class="article-thumb">
+                <a href="../publications.html" class="btn-nav">HOME</a>
+            </div>
+
+            <div class="main-content">
+                <h2>The Fundamental Concepts and Evolution of Databases</h2>
+                <div class="meta-info">
+                    <strong>By: Ashley K. | 2023, December 28</strong>
+                </div>
+
+                <h3>Abstract</h3>
+                <p>At its core, a database is an organized collection of related information designed to transform raw data into knowledge for decision-making (Chapter 4, n.d.). While the term often refers to digital systems, a database conceptually represents any repository where information is stored, described, and associated with other data points (Chapter 4, n.d.; Fundamentals, n.d.). In modern computing, these collections are managed by a Database Management System (DBMS), a complex software package that provides an efficient, safe, and convenient environment for multiple users to access and manipulate massive amounts of persistent data (Fundamentals, n.d.; Taipalus & Grahn, 2022).</p>
+                
+                <h3>Core Components and Structure</h3>
+                <p>Digital databases rely on metadata, often called a "data dictionary," which acts as self-descriptive information about the data itself (Fundamentals, n.d.). To ensure data integrity and minimize duplication, designers utilize a process known as normalization (Chapter 4, n.d.).</p>
+
+                <p>The structure of a database depends heavily on the data type being stored, which can range from simple text and numbers to complex objects like images or music files (Chapter 4, n.d.). These are typically categorized into three forms:</p>
+                <p><strong>Structured Data: </strong>Highly ordered quantitative data (e.g., dates, names) that fits neatly into rows and columns (Database Management Systems, n.d.).</p>
+                <p><strong>Unstructured Data: </strong>Qualitative data that cannot be analyzed with standard tools, such as audio, video, or social media posts (Database Management Systems, n.d.).</p>
+                <p><strong>Semi-structured Data: </strong>Data that does not reside in a relational format but contains tags or markers (e.g., JSON or XML) to separate elements (Database Management Systems, n.d.).</p>
+
+                <h3>The Relational vs. Non-Relational Paradigm</h3>
+                <p>Historically, the Relational Database Management System (RDBMS) has been the industry standard since E.F. Codd proposed the model in 1970 (Database Management Systems, n.d.). Relational databases organize data into tables connected by primary and foreign keys, ensuring strong ACID (Atomicity, Consistency, Isolation, Durability) properties (Győrödi et al., 2020; Sahatqija et al., 2018).</p>
+
+                <p>However, the rise of big data and cloud computing introduced NoSQL (Not Only SQL) databases. These systems offer superior horizontal scalability and flexibility, making them ideal for high-volume, unstructured data where strict schema consistency is less critical than availability and speed (Mihai, 2020; Sahatqija et al., 2018).</p>
+
+                <p><strong>References</strong></p>
+
+                <p dir="ltr" role="presentation">Chapter 4: Data and Databases. (n.d.). <em>In Information Systems for Business and Beyond.</em> 
+                   <a href="https://ecampusontario.pressbooks.pub/infosysbus/chapter/chapter-4-data-and-databases/" style="text-decoration: underline;">https://ecampusontario.pressbooks.pub/infosysbus/chapter/chapter-4-data-and-databases/</a>
+                </p>
+ 
+                <p dir="ltr" role="presentation">Fundamentals of Database Systems. (n.d.). 
+                    <a href="https://www.paaet.edu.kw/media/od0hikk2/database-management-systems.pdf" style="text-decoration: underline;">https://www.paaet.edu.kw/media/od0hikk2/database-management-systems.pdf</a>
+                </p>
+
+                <p dir="ltr" role="presentation">Database Management Systems. (n.d.). 
+                    <a href="http://ndl.ethernet.edu.et/bitstream/123456789/90333/3/DB%20System%20Lecture%20Note%20All%20in%20One.pdf" style="text-decoration: underline;">http://ndl.ethernet.edu.et/bitstream/123456789/90333/3/DB%20System%20Lecture%20Note%20All%20in%20One.pdf</a>
+                </p>
+
+                <p dir="ltr" role="presentation">Győrödi, C. A., Dumşe-Burescu, D. V., Zmaranda, D. R., Győrödi, R. Ş., Gabor, G. A., & Pecherle, G. D. (2020). Performance Analysis of NoSQL and Relational Databases with CouchDB and MySQL for Application’s Data Storage. <em>Applied Sciences, 10</em>(23), 8524. 
+                    <a href="https://doi.org/10.3390/app10238524" style="text-decoration: underline;">https://doi.org/10.3390/app10238524</a> Cited by: 88
+                </p>
+
+                <p dir="ltr" role="presentation">Mihai, G. (2020). Comparison between Relational and NoSQL Databases. <em>Annals of Dunarea de Jos University of Galati. Fascicle I. Economics and Applied Informatics, 26</em>(3), 38–42. 
+                    <a href="https://doi.org/10.35219/eai15840409134" style="text-decoration: underline;">https://doi.org/10.35219/eai15840409134</a> Cited by: 18
+                </p>
+
+                <p dir="ltr" role="presentation">Sahatqija, K., Ajdari, J., Zenuni, X., Raufi, B., & Ismaili, F. (2018). Comparison between relational and NOSQL databases. <em>2018 41st International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO), </em>0216–0221. 
+                    <a href="https://doi.org/10.23919/mipro.2018.8400041" style="text-decoration: underline;">https://doi.org/10.23919/mipro.2018.8400041</a> Cited by: 121
+                </p>
+
+                <p dir="ltr" role="presentation">Taipalus, T., & Grahn, H. (2022). NewSQL Database Management System Compiler Errors: Effectiveness and Usefulness. <em>International Journal of Human–Computer Interaction, 39</em>(19), 3936–3947
+                    <a href="https://doi.org/10.1080/10447318.2022.2108648" style="text-decoration: underline;">https://doi.org/10.1080/10447318.2022.2108648</a> Cited by: 11
+                </p>
+
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
