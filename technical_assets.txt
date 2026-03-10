@@ -1,0 +1,6 @@
+Technical assets:
+colors,
+Sheep Pink - #F29EB7 [LIGHT PINK]
+Deep Navy - #1A2D44 [LIKE NEAR BLACK BUT STILL BLUE]
+Accent Pink - #D3708B [DARK PINK]
+Sheep Shadow - #D5869E [DARK PINK, BUT LIGHTER THAN DARK PINK]
