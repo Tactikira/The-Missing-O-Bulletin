@@ -4,172 +4,170 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Publications | The Missing O Bulletin</title>
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    
     <style>
-        /* Base Styles */
+        /* General Styles */
         body { 
             background-color: #ffe2ea; 
             color: #1a2d44; 
             font-family: "Times New Roman", Times, serif; 
             margin: 0; 
-            line-height: 1.6;
+            padding: 0; 
         }
+        * { box-sizing: border-box; }
 
-        .container { 
-            max-width: 1200px; 
+        .row-container { 
+            max-width: 1440px; 
             margin: 0 auto; 
-            padding: 0 20px; 
+            display: flex;
+            padding: 20px;
         }
 
-        /* Header / Navbar Area */
-        header { 
+        /* Header Layout */
+        .site-header { 
             background-color: #d3708b; 
-            padding: 20px 0; 
-            border-bottom: 4px solid #1a2d44;
+            align-items: center; 
         }
-        .header-flex {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-        .header-left {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-        }
-        .logo { max-width: 80px; height: auto; }
-        h1.page-title { 
-            color: #1a2d44; 
-            font-size: 32px; 
-            letter-spacing: 5px; 
-            margin: 0; 
-        }
-
-        /* Home Button Style */
-        .btn-home {
-            background-color: #f29eb7;
-            color: #1a2d44;
-            text-decoration: none;
-            padding: 10px 25px;
-            border-radius: 8px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-        .btn-home:hover { background-color: #1a2d44; color: #f29eb7; }
-
-        /* Section Headings */
-        .year-heading {
-            color: #d3708b;
-            font-size: 28px;
-            border-bottom: 2px solid #d3708b;
-            margin: 40px 0 20px;
-            padding-bottom: 5px;
-        }
-
-        /* Publication Cards */
-        .pub-row {
-            display: grid;
-            grid-template-columns: 200px 1fr;
-            gap: 30px;
-            background: rgba(255, 255, 255, 0.3);
-            padding: 25px;
-            border-radius: 15px;
-            margin-bottom: 30px;
-            align-items: start;
-        }
-
-        .pub-meta { text-align: center; }
         
-        .btn-visit {
+        .logo-area { width: 10%; }
+        .title-area { width: 70%; padding-left: 20px; }
+        .nav-area { width: 20%; text-align: center; }
+
+        h1 { color: #1a2d44; font-size: 63px; margin: 0; }
+        .year-label { color: #d3708b; font-size: 38px; margin: 20px 0; font-weight: bold; }
+
+        /* Buttons */
+        .button {
             display: inline-block;
-            background-color: #1a2d44;
-            color: #ffe2ea;
             text-decoration: none;
-            padding: 8px 20px;
-            border-radius: 5px;
-            margin-top: 15px;
-            transition: 0.3s;
-        }
-        .btn-visit:hover { opacity: 0.8; transform: scale(1.05); }
-
-        .pub-content h3 { margin-top: 0; color: #1a2d44; }
-        .pub-content p { text-align: justify; font-size: 18px; }
-
-        footer {
             text-align: center;
-            padding: 50px 0;
-            color: #d3708b;
+            transition: 0.3s;
+            cursor: pointer;
+            border-radius: 6px;
             font-weight: bold;
         }
+        .btn-home { 
+            background-color: #f29eb7; 
+            color: #1a2d44; 
+            font-size: 21px; 
+            padding: 12px 35px; 
+        }
+        .btn-visit { 
+            background-color: #1a2d44; 
+            color: #ffe2ea; 
+            font-size: 16px; 
+            padding: 10px 40px;
+            margin-top: 15px;
+        }
+        .button:hover { opacity: 0.8; transform: translateY(-2px); }
 
-        /* Mobile View */
+        /* Publication Layout */
+        .pub-image-box { width: 25%; text-align: center; }
+        .pub-text-box { width: 75%; padding-left: 30px; }
+        
+        .pub-image-box img { 
+            width: 100%; 
+            max-width: 280px; 
+            display: block; 
+            margin: 0 auto 10px; 
+            border-radius: 4px;
+        }
+
+        .line-divider { border-top: 1px solid #dddddd; width: 100%; margin: 10px 0; }
+
+        /* Mobile Responsive */
         @media (max-width: 768px) {
-            .pub-row { grid-template-columns: 1fr; text-align: center; }
-            .header-flex { justify-content: center; gap: 20px; }
+            .row-container { flex-direction: column; text-align: center; }
+            .logo-area, .title-area, .nav-area, .pub-image-box, .pub-text-box { 
+                width: 100%; 
+                padding: 15px 0; 
+            }
+            h1 { font-size: 42px; }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="container header-flex">
-            <div class="header-left">
-                <img src="logo.png" alt="Logo" class="logo">
-                <h1 class="page-title">PUBLICATIONS</h1>
+    <header class="site-header">
+        <div class="row-container">
+            <div class="logo-area">
+                <img alt="Logo" src="logo.png" style="width:100%; max-width:120px;" />
             </div>
-            <a href="index.html" class="btn-home">HOME</a>
+            <div class="title-area">
+                <h1>PUBLICATIONS</h1>
+            </div>
+            <div class="nav-area">
+                <a href="index.html" class="button btn-home">HOME</a>
+            </div>
         </div>
     </header>
 
-    <main class="container">
+    <div class="content-wrapper">
         
-        <h2 class="year-heading">2026 PUBLICATIONS</h2>
-        <article class="pub-row">
-            <div class="pub-meta">
-                <strong>SERIES 2026</strong>
-                <p>Pub. #1</p>
-                <a href="articles/ai-trap.html" class="btn-visit">VISIT</a>
-            </div>
-            <div class="pub-content">
-                <h3>The Self-Fulfilling Prophecy: Why Replacing ICT Workers with AI is a Trap</h3>
-                <p>The corporate allure of "automated efficiency" has reached a fever pitch. This strategy ignores a fundamental law of technical ecosystems: complexity requires a custodian, not just a processor...</p>
-            </div>
-        </article>
+        <div class="line-divider"></div>
+        <div class="row-container" style="display: block;">
+            <div class="year-label">2026 PUBLICATIONS</div>
+        </div>
 
-        <h2 class="year-heading">2025 PUBLICATIONS</h2>
-        <p style="text-align: center; font-style: italic; color: #d3708b;">No publications archived for this year yet.</p>
-
-        <h2 class="year-heading">2024 PUBLICATIONS</h2>
-        <article class="pub-row">
-            <div class="pub-meta">
-                <strong>SERIES 2024</strong>
-                <p>Pub. #1</p>
-                <a href="#" class="btn-visit">VISIT</a>
+        <div class="row-container">
+            <div class="pub-image-box">
+                <img src="publication1series2026.png" alt="Publication 1 2026">
+                <a href="pub1-2026.html" class="button btn-visit">VISIT</a>
             </div>
-            <div class="pub-content">
-                <h3>Research Brief: The Evolution and Divergence of Modern Database Architectures</h3>
-                <p>This paper examines the transition from monolithic SQL systems to specialized NoSQL and NewSQL frameworks, highlighting the trade-offs necessitated by distributed computing constraints...</p>
+            <div class="pub-text-box">
+                <p style="letter-spacing: 2px;"><strong>PUBLICATION 1, SERIES 2026</strong></p>
+                <p style="font-size: 20px; text-align: justify; letter-spacing: 1px;">
+                    <strong>The Self-Fulfilling Prophecy: Why Replacing ICT Workers with AI is a Trap</strong><br><br>
+                    The corporate allure of "automated efficiency" has reached a fever pitch. On paper, the logic seems airtight: swap a high-salaried ICT department for an array of sophisticated AI agents, slash overhead, and watch the ROI soar. However, this strategy ignores a fundamental law: complexity requires a custodian, not just a processor...
+                </p>
             </div>
-        </article>
+        </div>
 
-        <h2 class="year-heading">2023 PUBLICATIONS</h2>
-        <article class="pub-row">
-            <div class="pub-meta">
-                <strong>SERIES 2023</strong>
-                <p>Pub. #14</p>
-                <a href="#" class="btn-visit">VISIT</a>
+        <div class="line-divider"></div>
+        <div class="row-container" style="display: block;">
+            <div class="year-label">2024 PUBLICATIONS</div>
+        </div>
+
+        <div class="row-container">
+            <div class="pub-image-box">
+                <img src="publication1series2024.png" alt="Publication 1 2024">
+                <a href="pub1-2024.html" class="button btn-visit">VISIT</a>
             </div>
-            <div class="pub-content">
-                <h3>The Fundamental Concepts and Evolution of Databases</h3>
-                <p>At its core, a database is an organized collection of related information. This piece discusses how modern computing collections are managed by a Database Management System (DBMS)...</p>
+            <div class="pub-text-box">
+                <p style="letter-spacing: 2px;"><strong>PUBLICATION 1, SERIES 2024</strong></p>
+                <p style="font-size: 20px; text-align: justify; letter-spacing: 1px;">
+                    <strong>Research Brief: The Evolution and Divergence of Modern Database Architectures</strong><br><br>
+                    For decades, the Relational Database Management System (RDBMS) was the industry standard. However, the explosion of "Big Data" and the requirements of cloud-scale applications have led to a fragmented landscape. This paper examines the transition from monolithic SQL systems to specialized NoSQL and NewSQL frameworks...
+                </p>
             </div>
-        </article>
+        </div>
 
-    </main>
+        <div class="line-divider"></div>
+        <div class="row-container" style="display: block;">
+            <div class="year-label">2023 PUBLICATIONS</div>
+        </div>
 
-    <footer>
-        <p>Everything made here is made by one person, thank you for visiting my page! :D</p>
-    </footer>
+        <div class="row-container">
+            <div class="pub-image-box">
+                <img src="publication14series2023.png" alt="Publication 14 2023">
+                <a href="pub14-2023.html" class="button btn-visit">VISIT</a>
+            </div>
+            <div class="pub-text-box">
+                <p style="letter-spacing: 2px;"><strong>PUBLICATION 14, SERIES 2023</strong></p>
+                <p style="font-size: 20px; text-align: justify; letter-spacing: 1px;">
+                    <strong>The Fundamental Concepts and Evolution of Databases</strong><br><br>
+                    At its core, a database is an organized collection of related information designed to transform raw data into knowledge for decision-making. While the term often refers to digital systems, a database conceptually represents any repository where information is stored, described, and associated with other data points...
+                </p>
+            </div>
+        </div>
+
+        <div class="line-divider"></div>
+        <div class="row-container" style="display: block;">
+            <p style="color: #d3708b; font-size: 20px; font-weight: bold;">Everything made here is made by one person, thank you for visiting my page! :D</p>
+        </div>
+    </div>
 
 </body>
 </html>
