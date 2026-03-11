@@ -1,5 +1,7 @@
-# The-Missing-O-Bulletin
-Just a website for news, games, and publications (not actual publications)
+# The Missing O Bulletin
+Just a website for news, games, and publications (not actual publications), very neat if you tell me.
+
+![Mingo](logo.png)
 
 > [!IMPORTANT]
 > TEST
